@@ -142,15 +142,15 @@
       "iconURL": "https://someshkar.github.io/karchive/950955e87ce8818d61e7c6826276745c/elf-icon.png",
       "tintColor": "#2F6BFF",
       "category": "developer",
-      "size": 4017260,
+      "size": 4056247,
       "versions": [
         {
-          "version": "0.1.202701020351",
-          "buildVersion": "202701020351",
-          "date": "2027-01-02T03:51:03Z",
+          "version": "0.1.202701020408",
+          "buildVersion": "202701020408",
+          "date": "2027-01-02T04:08:56Z",
           "localizedDescription": "Adds folder creation from the bot list — name folders, optionally nest them and add an emoji — and makes the top-left icon copy the active server address.",
-          "downloadURL": "https://someshkar.github.io/karchive/950955e87ce8818d61e7c6826276745c/ElfMobile-202701020351.ipa",
-          "size": 4017260,
+          "downloadURL": "https://someshkar.github.io/karchive/950955e87ce8818d61e7c6826276745c/ElfMobile-202701020408.ipa",
+          "size": 4056247,
           "minOSVersion": "26.0"
         },
         {
@@ -172,9 +172,9 @@
           "NSLocalNetworkUsageDescription": "Elf talks to the Mac running Elf on your local network."
         }
       },
-      "version": "0.1.202701020351",
-      "versionDate": "2027-01-02T03:51:03Z",
-      "downloadURL": "https://someshkar.github.io/karchive/950955e87ce8818d61e7c6826276745c/ElfMobile-202701020351.ipa"
+      "version": "0.1.202701020408",
+      "versionDate": "2027-01-02T04:08:56Z",
+      "downloadURL": "https://someshkar.github.io/karchive/950955e87ce8818d61e7c6826276745c/ElfMobile-202701020408.ipa"
     }
   ],
   "news": []
